@@ -1,13 +1,13 @@
 {% set name = "pyOMA-2" %}
-{% set version = "1.4.1" %}
+{% set version = "1.4.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyoma_2-{{ version }}.tar.gz
-  sha256: e64b11d658d290aea10f4bed80dacf0c2df233b3cd725512a2c8445d05ef94a5
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyoma_2-{{ version }}.tar.gz
+  sha256: b6f02c59ed9d177716587d9c440bcef0063170a0d030d93ae48a5a2cdf9e470b
 
 build:
   noarch: python
